@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal — Aptología (1497 estudios)
+# Estudios de vivienda: Portugal — Aptología (1498 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1213,6 +1213,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Ourém (Portugal) vs San Pedro Tlaquepaque (México): Ourém (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourem-pt-vs-san-pedro-tlaquepaque-mx.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-san-pedro-tlaquepaque-mx>
 - [Venta en Ourém (Portugal) vs Santa Cruz de la Sierra (Bolivia): Ourém (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourem-pt-vs-santa-cruz-de-la-sierra-bo.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-santa-cruz-de-la-sierra-bo>
 - [Venta en Ourém (Portugal) vs Sapucaia do Sul (Brasil): Ourém (Portugal) es 5,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourem-pt-vs-sapucaia-do-sul-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-sapucaia-do-sul-br>
+- [Venta en Ourém (Portugal) vs Surrey (Canadá): Surrey (Canadá) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourem-pt-vs-surrey-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-surrey-ca>
 - [Venta en Ourém (Portugal) vs São Leopoldo (Brasil): Ourém (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourem-pt-vs-sao-leopoldo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-sao-leopoldo-br>
 - [Venta en Ourém (Portugal) vs Tigre (Argentina): Tigre (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourem-pt-vs-tigre-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-tigre-ar>
 - [Venta en Ourém (Portugal) vs Villa la Angostura (Argentina): Ourém (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourem-pt-vs-villa-la-angostura-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-villa-la-angostura-ar>
