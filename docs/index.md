@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal — Aptología (742 estudios)
+# Estudios de vivienda: Portugal — Aptología (744 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -311,6 +311,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Covilhã (Portugal) vs Lacar (Argentina): Lacar (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-covilha-pt-vs-lacar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-covilha-pt-vs-lacar-ar>
 - [Venta en Covilhã (Portugal) vs Lisboa (Portugal): Lisboa (Portugal) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-covilha-vs-lisboa.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-covilha-vs-lisboa>
 - [Venta en Covilhã (Portugal) vs Luque (Paraguay): Covilhã (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-covilha-pt-vs-luque-py.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-covilha-pt-vs-luque-py>
+- [Venta en Covilhã (Portugal) vs Monterrey (México): Monterrey (México) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-covilha-pt-vs-monterrey-mx.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-covilha-pt-vs-monterrey-mx>
 - [Venta en Covilhã (Portugal) vs Posadas (Argentina): Covilhã (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-covilha-pt-vs-posadas-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-covilha-pt-vs-posadas-ar>
 - [Venta en Covilhã (Portugal) vs Punta Cana (República Dominicana): Covilhã (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-covilha-pt-vs-punta-cana-do.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-covilha-pt-vs-punta-cana-do>
 - [Venta en Covilhã (Portugal) vs Samambaia (Brasil): Covilhã (Portugal) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-covilha-pt-vs-samambaia-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-covilha-pt-vs-samambaia-br>
@@ -399,6 +400,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Figueira da Foz (Portugal) vs Jaén (España): Figueira da Foz (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-figueira-da-foz-pt-vs-jaen-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-figueira-da-foz-pt-vs-jaen-es>
 - [Venta en Figueira da Foz (Portugal) vs Moreno (Argentina): Figueira da Foz (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-figueira-da-foz-pt-vs-moreno-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-figueira-da-foz-pt-vs-moreno-ar>
 - [Venta en Figueira da Foz (Portugal) vs Nantes (Francia): Figueira da Foz (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-figueira-da-foz-pt-vs-nantes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-figueira-da-foz-pt-vs-nantes-fr>
+- [Venta en Figueira da Foz (Portugal) vs Varginha (Brasil): Figueira da Foz (Portugal) es 5,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-figueira-da-foz-pt-vs-varginha-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-figueira-da-foz-pt-vs-varginha-br>
 - [Venta en Funchal (Portugal) vs Las Palmas de Gran Canaria (España): Funchal (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-funchal-pt-vs-las-palmas-de-gran-canaria-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-funchal-pt-vs-las-palmas-de-gran-canaria-es>
 - [Venta en Funchal (Portugal) vs Luján (Argentina): Funchal (Portugal) es 3,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-funchal-pt-vs-lujan-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-funchal-pt-vs-lujan-ar>
 - [Venta en Funchal (Portugal) vs Passo Fundo (Brasil): Funchal (Portugal) es 8,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-funchal-pt-vs-passo-fundo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-funchal-pt-vs-passo-fundo-br>
